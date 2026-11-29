@@ -78,6 +78,7 @@
 | 하고 싶은 일 | 먼저 쓸 스킬 |
 |---|---|
 | 지시를 전문가 수준으로 다시 쓰기 | `deeper` |
+| 목적에 맞는 사고 틀로 답하기 (비판·역산 로드맵·의사결정 표·기회 10개·전략 고문 등 10모드) | `thinking-modes` |
 | 반복 업무를 플레이북으로 | `delegation-loop` |
 | 검색·AI 답변 노출 (SEO/AEO/GEO/네이버) | `fire-your-seo-agency` |
 | 정책 보고서·규제 개선 건의 | `policy-report` |
