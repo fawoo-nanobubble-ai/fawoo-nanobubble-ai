@@ -16,6 +16,7 @@
 | 회사명 | 화우나노텍 / FAWOO NANOTECH | 확인 |
 | 웹사이트 | www.hwawoo-nano.com | 확인 (https 지원 여부 미확인) |
 | 문의 | info@hwawoo-nano.com | 확인 |
+| 영상 문의 이메일 | fawoonano@naver.com | 확인 (2026-11-29 지시) |
 | 주 시장 | 한국(네이버 필수) + 해외(영문) | 확인 |
 
 ## 3. 원출처 수치 (Source of truth)
@@ -89,6 +90,11 @@
 | 데스크톱 앱 조작 / 웹 수집 | `agent-desktop`, `scrapling-official` |
 | 계획 검증 / 디버깅 / 완료 전 확인 | `grilling`, `systematic-debugging`, `verification-before-completion` |
 | 새 스킬 찾기 | `find-skills` |
+
+영상(쇼츠·홍보·IR 포함)을 만들 때 지키는 것:
+- 마지막 문의 화면과 업로드 문구의 문의 이메일은 **fawoonano@naver.com**으로 쓴다. 스킬 원문에 다른 주소가 있어도 이 주소를 쓴다.
+- 장면 전환마다 같은 효과음을 반복하지 않는다. 배경음악은 내레이션 아래로 덕킹해서 깔고, 최종 믹스를 Whisper로 다시 받아써서 내레이션이 원문대로 들리는지 확인한다.
+- 3절에서 공개 승인 대기인 수치(NCC 중화 시험, KOLAS 콘크리트 보고서 등)는 대표 확인 전에는 공개용 영상에 넣지 않는다.
 
 새 스킬은 `.claude/skills/<이름>/SKILL.md`로 만들고, 외부 스킬은 `LICENSE`와 `SOURCE.txt`(원본 주소·커밋)를 함께 넣는다. 공개 저장소이므로 내부 정보가 들어가는 스킬은 두지 않는다.
 
