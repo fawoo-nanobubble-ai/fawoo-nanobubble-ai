@@ -15,11 +15,15 @@ conditions are in the white paper.
 | Mean bubble size | ~150 nm (typical) | NanoSight LM-10 / NS300 (NTA) | Pamphlet FN2506-E03 (2025-06), technical brochure (2026-01) |
 | Bubble concentration | 2–6 × 10⁸ /mL (typical) | Same | Same |
 | Ultrapure water, no gas, 2 passes | 84.3 nm, 4.40 × 10⁸ /mL | NanoSight NS300 | Pamphlet FN2506-E03 |
-| CO₂ neutralization | Ca(OH)₂ solution pH 12.50 → 5.05 | CO₂ 30 LPM, 4 bar | Technical brochure; Research Square preprint |
+| Alkaline wastewater neutralization (field) | pH 12.77 → 8.88 with no sulfuric acid; pH 8.80 within 15 s of CO₂ injection | Hanwha TotalEnergies Daesan NCC (naphtha cracking center), Nov 2025, 24 t/h continuous, ~30 °C, single pass, on-site measurement | Company IR materials (2026-11) |
+| CO₂ neutralization (lab) | Ca(OH)₂ solution pH 12.50 → 5.05 | CO₂ 30 LPM, 4 bar | Technical brochure; Research Square preprint |
+| Carbon-storing concrete | 28-day compressive strength 35.9 MPa with 3% less cement (plain mix 32.5 MPa, 110%); mixing water holds 1,918 mg/L dissolved CO₂ | KS F 2405, Hanyang University ERICA, lab mix (field mixes and materials differ) | KOLAS test report R-25-009 (2025-08) |
+| Dissolved oxygen | 8.9 → 36.8 mg/L (about 4×) | XM1 unit, tap water, O₂ 2 L/min, 350 W pump, 19.5 °C | Company IR materials (2026-11) |
 | Chemical additives | None (gas + water only) | — | Process design |
-| Core patent | PCT/KR2020/004646, registered in 16 jurisdictions | — | Technical brochure (2026-01) |
+| Core patents | 3 patent families, 68 registrations in 39 countries (country duplicates counted); lead patent PCT/KR2020/004646 | — | Company patent register (2026-11-04) |
+| International | Sewage treatment unit sold in India (ORAIPL); 2 pilot projects selected by IDB Lab (Inter-American Development Bank) in Colombia; unit supplied to Türkiye's Black Sea Agricultural Research Institute | — | Company IR materials (2026-11) |
 
-_Last updated: 2026-11-12_
+_Last updated: 2026-11-29_
 
 ## Application areas
 
