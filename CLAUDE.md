@@ -86,6 +86,7 @@
 |---|---|
 | 지시를 전문가 수준으로 다시 쓰기 | `deeper` |
 | 반복 업무를 플레이북으로 | `delegation-loop` |
+| 숫자 지표 하나를 밤새 자동 실험으로 개선 (백테스트·예측 모델·LLM 학습) | `autoresearch` |
 | 검색·AI 답변 노출 (SEO/AEO/GEO/네이버) | `fire-your-seo-agency` |
 | 정책 보고서·규제 개선 건의 | `policy-report` |
 | 발표 덱·IR 슬라이드 | `fawoo-motion-deck` |

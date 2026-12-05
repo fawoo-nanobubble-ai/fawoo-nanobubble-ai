@@ -1,0 +1,4 @@
+https://github.com/karpathy/autoresearch @ 228791fb499afffb54b46200aca536f79142f117 (2026-03-25)
+upstream/program.md: 원문 그대로 복사 (수정 없음)
+SKILL.md, scripts/, examples/: 화우나노텍 저장소용으로 새로 쓴 것 (원본 코드 아님)
+원본 train.py / prepare.py 는 복사하지 않았다. GPU 머신에서 scripts/setup_llm.sh 가 위 커밋으로 받는다.
