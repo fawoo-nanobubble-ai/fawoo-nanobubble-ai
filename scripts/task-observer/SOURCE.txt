@@ -1,0 +1,9 @@
+원본: https://github.com/rebelytics/one-skill-to-rule-them-all
+커밋: 407f62489d7553c67e7579c4f16ecd20f05371c2 (2026-12-04, task-observer v3.14.0)
+저작자: Eoghan Henn and contributors
+라이선스: CC BY 4.0 (LICENSE)
+
+가져온 부분
+- activation-block.txt: skills/task-observer/references/environments.md "The activation block" (template of v3.13.0), 원문 그대로. 경로 자리표시 [ABSOLUTE PATH]는 install.sh가 채운다.
+- session-start-hook.sh: 같은 파일 "A session-start hook". 변경: 경로 고정값을 파일 안에 적도록 바꿈, 플러그인 업데이트 후 스킬 폴더를 다시 찾는 대체 탐색 추가.
+install.sh, README.md는 화우나노텍이 새로 쓴 것이다.

@@ -84,11 +84,13 @@ PC 설치(Claude Code 안에서):
 /reload-plugins
 ```
 
-그다음 Claude Code에 이렇게 시키면 된다:
+그다음 PC 터미널(Windows는 Git Bash)에서 이 저장소 폴더를 열고 실행한다:
 
-> task-observer의 references/environments.md "Recommended activation setup"과 "A session-start hook" 절을 읽고, 관찰 폴더를 `D:\FAWOO_ARCHIVE` 밖의 개인 폴더(예: `C:\Users\<나>\claude-observer`)로 고정해서 활성화 블록을 내 개인 `~/.claude/CLAUDE.md`에 넣어 줘. 저장소 CLAUDE.md는 건드리지 마.
+```bash
+bash scripts/task-observer/install.sh
+```
 
-설치 후 **새 세션**을 열어 `skill-observations/session-starts.log`에 줄이 찍히는지 확인한다(설치한 세션에서는 확인되지 않는다).
+활성화 블록을 개인 `~/.claude/CLAUDE.md`에 붙이고, 관찰 폴더를 `~/claude-observer`로 고정하고, SessionStart 훅까지 등록한다. 블록 뜻풀이, 확인 방법, 되돌리는 법은 [`scripts/task-observer/README.md`](../scripts/task-observer/README.md)에 있다.
 
 ## 3. 이 저장소에 직접 넣지 않은 이유
 
