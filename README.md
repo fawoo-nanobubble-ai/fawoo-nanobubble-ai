@@ -1,29 +1,25 @@
-# FAWOO NANOTECH (화우나노텍) — Nanobubble Technology
+# FAWOO NANOTECH (화우나노텍): Nanobubble Technology
 
 FAWOO NANOTECH develops nanobubble generators that form bubbles by surface friction in a flow path,
 and applies them to industrial water problems: neutralizing strongly alkaline wastewater with CO₂,
 carbon capture and utilization (CCU) in concrete, and oxygen nanobubble water for irrigation and
-aquaculture. CES Innovation Awards 2025 and 2026.
+aquaculture. CES Innovation Awards Honoree 2025 and 2026.
 
-## Key figures
+## Key measured results
 
-All figures are company-reported and come from published company documents. Instruments and
-conditions are in the white paper.
+Website: **https://fawoo-nanobubble-ai.github.io/nanobubble-technology/** (current reference; every figure carries its test conditions)
 
-| Metric | Value | Method | Source |
-|---|---|---|---|
-| Mean bubble size | ~150 nm (typical) | NanoSight LM-10 / NS300 (NTA) | Pamphlet FN2506-E03 (2025-06), technical brochure (2026-01) |
-| Bubble concentration | 2–6 × 10⁸ /mL (typical) | Same | Same |
-| Ultrapure water, no gas, 2 passes | 84.3 nm, 4.40 × 10⁸ /mL | NanoSight NS300 | Pamphlet FN2506-E03 |
-| Alkaline wastewater neutralization (field) | pH 12.77 → 8.88 with no sulfuric acid; pH 8.80 within 15 s of CO₂ injection | Hanwha TotalEnergies Daesan NCC (naphtha cracking center), Nov 2025, 24 t/h continuous, ~30 °C, single pass, on-site measurement | Company IR materials (2026-11) |
-| CO₂ neutralization (lab) | Ca(OH)₂ solution pH 12.50 → 5.05 | CO₂ 30 LPM, 4 bar | Technical brochure; Research Square preprint |
-| Carbon-storing concrete | 28-day compressive strength 35.9 MPa with 3% less cement (plain mix 32.5 MPa, 110%); mixing water holds 1,918 mg/L dissolved CO₂ | KS F 2405, Hanyang University ERICA, lab mix (field mixes and materials differ) | KOLAS test report R-25-009 (2025-08) |
-| Dissolved oxygen | 8.9 → 36.8 mg/L (about 4×) | XM1 unit, tap water, O₂ 2 L/min, 350 W pump, 19.5 °C | Company IR materials (2026-11) |
-| Chemical additives | None (gas + water only) | — | Process design |
-| Core patents | 3 patent families, 68 registrations in 39 countries (country duplicates counted); lead patent PCT/KR2020/004646 | — | Company patent register (2026-11-04) |
-| International | Sewage treatment unit sold in India (ORAIPL); 2 pilot projects selected by IDB Lab (Inter-American Development Bank) in Colombia; unit supplied to Türkiye's Black Sea Agricultural Research Institute | — | Company IR materials (2026-11) |
+| Result | Conditions |
+|---|---|
+| Spent caustic pH 12.77 → 8.88 with CO₂ only, no sulfuric acid | Hanwha TotalEnergies Daesan field test, 19 Nov 2025, 7 L/min test unit, about 30 °C, CO₂ 50 to 55 L/min, measured 15 s after CO₂ injection; 4 runs ended at pH 8.58 to 9.17 |
+| Concrete 28-day strength 110.5% with 3% less cement (35.9 vs 32.5 MPa) | KOLAS-accredited test report R-25-009 (Aug 2025), KS F 2405, lab mix |
+| Concrete 1-day strength 65.9 → 86.5 MPa (+31%) | Working PHC pile plant's 80 MPa mix, only the batch water changed; cast at Sungwon Pile, tested by KCL; 2 cylinders per condition, interim |
+| Mean bubble size 84.3 nm, 4.40 × 10⁸ /mL | Ultrapure water, 2 passes, no gas added; NanoSight NS300 (NTA), Korea Brain Research Institute |
+| Dissolved oxygen 8.9 → 36.8 mg/L | XM1 unit, tap water, O₂ 2 L/min, 350 W pump, 19.5 °C |
+| Patents | 69 granted in 39 countries from 3 PCT families, incl. US 12,042,771 and US 12,611,636, Saudi Arabia SA22271 |
+| International | Sewage treatment unit in India; 2 IDB Lab pilot projects in Colombia; unit at Türkiye's Black Sea Agricultural Research Institute; KAUST uses Fawoo units in CO₂ research |
 
-_Last updated: 2026-11-29_
+_Last updated: 2026-12-23_
 
 ## Application areas
 
@@ -36,7 +32,9 @@ _Last updated: 2026-11-29_
 
 ## Technical resources
 
-- [Nanobubble Technical White Paper](https://github.com/fawoo-nanobubble-ai/nanobubble-technology/blob/main/README.md)
+- [Technical hub website](https://fawoo-nanobubble-ai.github.io/nanobubble-technology/)
+- [Spent caustic CO₂ neutralization](https://fawoo-nanobubble-ai.github.io/nanobubble-technology/spent-caustic-co2-neutralization.html)
+- [CO₂ mixing water for concrete](https://fawoo-nanobubble-ai.github.io/nanobubble-technology/concrete-co2-mixing-water.html)
 - [Application Cases](https://github.com/fawoo-nanobubble-ai/nanobubble-technology/blob/main/Application_Cases.md)
 - [Generation Methods Compared](https://github.com/fawoo-nanobubble-ai/nanobubble-technology/blob/main/Comparison_Analysis.md)
 
@@ -48,4 +46,4 @@ visibility, YouTube scripts, short-form video, presentation decks and policy rep
 
 ## Contact
 
-[Website](http://www.hwawoo-nano.com) · [Inquiry](mailto:info@hwawoo-nano.com)
+kkw@fawoonanotech.com · +82 32 323 8101 · Bucheon, Gyeonggi-do, Republic of Korea · World of Concrete 2027, booth N369 (19 to 21 Jan 2027)
